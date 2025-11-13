@@ -2,7 +2,7 @@
 MQTT to BLE for control 8ch. of MOC Power Module
 
 This code for complire on Arduino IDE Device: ESP32 Dev Module  
-it use for control 8ch MOC Power Module that sale in Aliexpress  https://th.aliexpress.com/item/1005008341273146.html?spm=a2g0o.order_list.order_list_main.35.63ea1802HNCZEz&gatewayAdapt=glo2tha 
+it use for control 8ch MOC Power Module that sale in Aliexpress  https://th.aliexpress.com/item/1005008341273146.html?spm=a2g0o.order_list.order_list_main.35.63ea1802HNCZEz&gatewayAdapt=glo2tha  
 It use NimBLEDevice version 2.3.6 by h2hero  
 and pubsubclient version 2.8 by Nick  
   
