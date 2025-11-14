@@ -37,5 +37,5 @@ AB_speed and CD_speed  is use for control speed. you can set between 0 - 255 (0x
 Code will change MQTT payload to be BLE write message to GATT UUID 0000fff2-0000-1000-8000-00805f9b34fb
 message is total 11 byte
 
-0x5A,0x6B,0x02,0x00,0x05,<AB_mode>,<AB_speed,<CD_mode>,<CD_speed>,0x01,<check sum>  
+0x5A,0x6B,0x02,0x00,0x05,<AB_mode>,<AB_speed,<CD_mode>,<CD_speed>,0x01,\<check sum\>  
 
